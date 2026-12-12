@@ -29,10 +29,10 @@
 <body>
 <main>
   <h1><span>Brillion</span> Privacy Policy</h1>
-  <div class="meta">Effective November 21, 2026 · Updated December 7, 2026</div>
+  <div class="meta">Effective November 21, 2026 · Updated December 11, 2026</div>
 
   <div class="box">
-    <strong>The short version.</strong> Brillion is a trivia game. We keep what's needed to run it: an account ID, the answers you play and your scores, and, if you use Friends, a username you choose. You can play without giving us an email. When you choose a sign-in provider or buy Pro on the web, we use the account or billing information described below. We don't show ads or sell or share your data for advertising. Brillion checks guesses against prepared answer lists. You can delete your account and its data at any time in the app.
+    <strong>The short version.</strong> Brillion is a trivia game. We keep what's needed to run it: an account ID, the answers you play and your scores, and, if you use Friends, a username you choose. You can play without giving us an email. When you choose a sign-in provider or buy Pro on the web, we use the account or billing information described below. We don't show ads in the app or sell your data. We use Apple's attribution service to measure our own App Store ads. Brillion checks guesses against prepared answer lists. You can delete your account and its data at any time in the app.
   </div>
 
   <h2>Who we are</h2>
@@ -48,12 +48,12 @@
     <tr><td><strong>Notification token.</strong> If you turn on notifications, a push token for your device (from Apple, through Expo's push service).</td><td>To send friend alerts (requests, duels, scores). Your iPhone schedules your daily reminder locally. Turn them off any time in iPhone Settings.</td></tr>
     <tr><td><strong>Custom topics.</strong> Topics you type and the prompt packs created for you.</td><td>To build and replay your topic dives. The questions built for a topic can also be used to make dives for other players who ask for the same topic (see "What other players see").</td></tr>
     <tr><td><strong>Subscription status.</strong> Whether you have Brillion Pro and when it renews or ends. Apple processes iPhone purchases. On the web, RevenueCat and Stripe process subscriptions using your billing email and any billing address required at checkout. Brillion does not receive your full card number.</td><td>To unlock Pro features.</td></tr>
-    <tr><td><strong>App usage and diagnostics.</strong> Which screens and features you use (for example "finished a dive", "opened the paywall", "sent a duel"), scores and tiers, and crash and error reports with your device model, iOS version and app version. Linked to your account ID. Never the answers you type, your username or your topics.</td><td>To find where the app is confusing or broken, fix crashes, and decide what to improve. You can turn off usage analytics in Settings; crash reports stay on so we can fix problems.</td></tr>
+    <tr><td><strong>App usage and diagnostics.</strong> Which screens and features you use (for example "finished a dive", "opened the paywall", "sent a duel"), scores and tiers, and crash and error reports with your device model, iOS version, language, time zone and app version. On the website, usage events include your device type, operating system and version, screen size, language and time zone. Linked to your account ID. Never the answers you type, your username or your topics.</td><td>To find where the app is confusing or broken, fix crashes, and decide what to improve. You can turn off usage analytics in Settings; crash reports stay on so we can fix problems. See "Your choices and rights" for how the website asks first.</td></tr>
     <tr><td><strong>Technical data.</strong> Our hosting providers keep standard server logs, which include IP addresses and request times.</td><td>To keep the service running, secure and free of abuse.</td></tr>
-    <tr><td><strong>On your device.</strong> Your settings (sound, haptics), today's result and your sign-in session are stored on your phone or browser.</td><td>So the app works quickly and remembers you.</td></tr>
+    <tr><td><strong>On your device.</strong> Your settings (sound, haptics, usage analytics), today's result and your sign-in session are stored on your phone or browser.</td><td>So the app works quickly and remembers you.</td></tr>
   </table>
   </div>
-  <p>We don't collect your contacts, location, photos or advertising identifiers, and the app contains no advertising SDKs. We don't track you across other companies' apps or websites.</p>
+  <p>We don't collect your contacts, location, photos or your device's advertising identifier. On iPhone, we use Apple's App Store attribution service to measure installs and subscriptions from our Apple Ads campaigns. We don't track you across other companies' apps or websites.</p>
 
   <h2>What other players see</h2>
   <ul>
@@ -70,16 +70,16 @@
   <p>We use a small number of providers to run Brillion. They process data on our behalf and only for these purposes:</p>
   <ul>
     <li><strong>Supabase</strong> hosts our database, accounts and server functions (United States).</li>
-    <li><strong>OpenAI</strong> helps write prompts and prepare answer lists. When your topic needs a new pack, we send the topic text to OpenAI to screen it and build your dive. If you choose to save a username, we send OpenAI the proposed name and normalized spellings to screen it. The app explains this at each action. If you agree to gameplay answer checks, we may send an unlisted guess and its question to OpenAI. If you allow the updated topic-aware web check, the question can include its topic. We do not send your account ID for these features.</li>
-    <li><strong>TypeSafe AI</strong> can receive an unlisted guess, its question, topic, answer rules, and related public evidence to check the answer and estimate its rarity. The app asks for permission before using TypeSafe AI for answer checks. We do not send your account ID for these checks.</li>
-    <li><strong>Wikipedia</strong> can receive an unlisted gameplay guess to look for a public reference, after you agree to answer checks.</li>
-    <li><strong>Serper</strong>, a web search service that returns Google search results, can receive the topic text and the name of a proposed answer when your topic needs a new pack, to find public fan-wiki and web pages that confirm the answer. It does not receive your account ID for this search. Serper can also receive an unlisted guess, its question, topic, and answer rules to find public references after you allow web search. The app explains whether web search is included when you enable <strong>AI answer checks</strong> or needs separate permission. We do not send your account ID for this search. You can manage answer checks under Me → Settings → How Brillion uses AI.</li>
+    <li><strong>OpenAI</strong> helps write prompts and prepare answer lists. When your topic needs a new pack, we send the topic text to OpenAI to screen it and build your dive. If you choose to save a username, we send OpenAI the proposed name and normalized spellings to screen it. The app explains this at each action. When gameplay answer checks are on, we may send an unlisted guess and its question to OpenAI. When web search is also on, the question can include its topic. We do not send your account ID for these features.</li>
+    <li><strong>TypeSafe AI</strong> can receive an unlisted guess, its question, topic, answer rules, and related public evidence to check the answer and estimate its rarity. This is part of gameplay answer checks. We do not send your account ID for these checks.</li>
+    <li><strong>Wikipedia</strong> can receive an unlisted gameplay guess to look for a public reference, when answer checks are on.</li>
+    <li><strong>Serper</strong>, a web search service that returns Google search results, can receive the topic text and the name of a proposed answer when your topic needs a new pack, to find public fan-wiki and web pages that confirm the answer. It does not receive your account ID for this search. Serper can also receive an unlisted guess, its question, topic, and answer rules to find public references when web search is on. We do not send your account ID for this search. Answer checks and web search start on for every player; you can turn either off under Me → Settings → How Brillion uses AI.</li>
     <li><strong>Expo</strong> (650 Industries) relays push notifications to Apple. It receives your device's push token and the notification text.</li>
-    <li><strong>RevenueCat</strong> manages subscriptions. It receives your Brillion account ID, App Store or web purchase records and the billing contact details used at web checkout. It sends subscription events (such as a trial starting) to PostHog.</li>
+    <li><strong>RevenueCat</strong> manages subscriptions. It receives your Brillion account ID, App Store or web purchase records and the billing contact details used at web checkout. On iPhone, it also receives an Apple attribution token to match eligible installs and subscriptions to Brillion’s Apple Ads campaigns. It sends subscription events (such as a trial starting) to PostHog.</li>
     <li><strong>Stripe</strong> processes web payments for RevenueCat, including your payment details and billing address when required.</li>
     <li><strong>Google</strong> provides optional Google sign-in. Google's basic account data is stored by Supabase for authentication and account linking. We don't sell it, use it for advertising, or pass it to analytics, AI, or payment providers as Google account data. Our use complies with the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</li>
     <li><strong>Vercel</strong> hosts the web game and processes standard request data, including IP addresses.</li>
-    <li><strong>PostHog</strong> (United States) provides product analytics. It receives the usage events described above with your account ID. It's set to discard IP addresses, location lookup is off, and screen recording is off.</li>
+    <li><strong>PostHog</strong> (United States) provides product analytics for the app and the website. It receives the usage events described above with your account ID. It's set to discard IP addresses, location lookup is off, and screen recording is off. On the website, PostHog stores nothing in your browser.</li>
     <li><strong>Sentry</strong> (United States) provides crash and error reporting. It receives crash and error reports with your account ID, device model, iOS version and app version. It's set not to store IP addresses.</li>
     <li><strong>Apple</strong> provides Sign in with Apple and App Store payments, under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</li>
   </ul>
@@ -98,10 +98,29 @@
   <h2>Your choices and rights</h2>
   <ul>
     <li>You can turn off gameplay answer checks in Me → Settings → How Brillion uses AI.</li>
+    <li>You can turn off usage analytics in Me → Settings → Share usage analytics. On the website, usage analytics stay off if your browser sends Do Not Track or Global Privacy Control. If your device is set to a time zone in the EU, EEA or UK, the website asks first and sends nothing unless you agree.</li>
     <li><strong>Delete your account</strong> in the app: Me → Settings → Delete account. This permanently deletes your account, plays, answers, topic packs, username, friends, requests, blocks, notification tokens and Pro record. Questions kept for reuse on a topic only you asked for are deleted too; questions on a topic other players also asked for carry nothing linked to you and expire within 22 days. To stop renewals, cancel first in Apple Subscriptions for iPhone purchases or use the Manage subscription link in your Brillion billing email for web purchases. Payment providers may retain records needed for billing, disputes or legal obligations.</li>
-    <li><strong>Access or correct</strong> your data, or ask any privacy question, by emailing <a href="mailto:brillionapp@gmail.com">brillionapp@gmail.com</a>. Depending on where you live (for example the EU, UK or California), you may have additional rights, such as data portability or objecting to processing; we honor these requests.</li>
+    <li><strong>Access or correct</strong> your data, or ask any privacy question, by emailing <a href="mailto:brillionapp@gmail.com">brillionapp@gmail.com</a>. Depending on where you live (for example the EU, UK or California), you may have additional rights, such as data portability or objecting to processing; we honor these requests. For the EU, EEA and UK, see the next section.</li>
     <li>You can play without signing in. Signing in with Apple or Google is optional.</li>
   </ul>
+
+  <h2>If you're in the EU, EEA or UK</h2>
+  <p>Data protection law there (the GDPR and the UK GDPR) asks us to say why we may use your data and how it's protected when it leaves Europe. Brillion is the controller of your data; contact us at <a href="mailto:brillionapp@gmail.com">brillionapp@gmail.com</a>.</p>
+  <div class="wrap">
+  <table>
+    <tr><th>What we do</th><th>Legal basis</th></tr>
+    <tr><td>Run your account and the game: gameplay, scores, friends, duels and Group Dives, custom topics and their prompt packs, notifications you turn on, and Pro.</td><td>To provide the service you asked for (contract).</td></tr>
+    <tr><td>Check unlisted guesses with AI and web search.</td><td>Our legitimate interest in scoring answers fairly, including correct answers that aren't on our list yet. Checks start on; you can turn them off in Me → Settings → How Brillion uses AI.</td></tr>
+    <tr><td>Usage analytics on the website.</td><td>Your consent, asked before anything is sent. You can withdraw it in Me → Settings → Share usage analytics.</td></tr>
+    <tr><td>Usage analytics in the iPhone app.</td><td>Our legitimate interest in finding what's confusing or broken and deciding what to improve. You can turn it off in Me → Settings → Share usage analytics.</td></tr>
+    <tr><td>Crash reports, server logs, username screening and reports, and preventing abuse.</td><td>Our legitimate interest in keeping the game working, secure and safe.</td></tr>
+    <tr><td>Measuring our own Apple Ads campaigns on iPhone.</td><td>Our legitimate interest in knowing which of our ads work.</td></tr>
+    <tr><td>Keeping billing records.</td><td>Our legal obligations, such as tax and accounting.</td></tr>
+  </table>
+  </div>
+  <p>Withdrawing consent stops future use; it doesn't affect what was done before. Where we rely on legitimate interest, you can object, and we'll stop unless we have a strong reason to continue, such as security.</p>
+  <p><strong>Transfers outside Europe.</strong> Most of our service providers are based in, or process data in, the United States. When your data leaves the EU, EEA or UK, it's protected by the European Commission's Standard Contractual Clauses (with the UK addendum) in our providers' data processing terms, or by the EU–U.S. Data Privacy Framework and its UK extension where a provider is certified.</p>
+  <p><strong>Your rights.</strong> You can ask to access, correct, delete or receive a copy of your data, to restrict or object to how we use it, and to withdraw consent at any time. Email <a href="mailto:brillionapp@gmail.com">brillionapp@gmail.com</a>. You can also complain to your local data protection authority (in the UK, the Information Commissioner's Office).</p>
 
   <h2>Children</h2>
   <p>Brillion isn't directed at children under 13, and we don't knowingly collect personal data from them. If you believe a child under 13 has used Brillion, contact us and we'll delete the account.</p>
